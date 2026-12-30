@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 188">
+ <title>Sunrise over a mountain lake</title>
+ <defs>
+  <path id="fir" d="M0 0l-2 11-2 4 3-1-6 10 5-2-5 7 4-1-7 10 6-2-9 13 8-3-5 6 4-1-9 9 9-1-5 6 8-3 2 10h2l1-12 12 4-6-7 8 3-10-11 6 2-7-8 7 3-9-13 8 4-8-11 4 2-5-8 5 2-6-10 3 2Z"/>
+  <g id="grove">
+   <use href="#fir" transform="translate(0 28) scale(.65)"/>
+   <use href="#fir" transform="translate(11 12) scale(.86)"/>
+   <use href="#fir" transform="translate(17 33) scale(.58)"/>
+   <use href="#fir" transform="translate(30 21) scale(.75)"/>
+   <use href="#fir" transform="translate(35 40) scale(.46)"/>
+   <use href="#fir" x="46"/>
+   <use href="#fir" transform="translate(57 24) scale(.7)"/>
+  </g>
+  <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5 5 0" stroke="#fffef9" opacity=".35" stroke-width="1.5"/></pattern>
+  <filter id="paper" x="0%" y="0%" width="100%" height="100%">
+   <feTurbulence type="fractalNoise" baseFrequency=".56" numOctaves="3" result="n"/>
+   <feColorMatrix in="n" type="saturate" values="0"/>
+   <feComposite operator="in" in2="SourceGraphic"/>
+   <feBlend in2="SourceGraphic" mode="soft-light"/>
+  </filter>
+  <path id="range" d="M0 82 47 74 114 96 178 69 198 72 242 41 255 45 293 19 301 24 311 24 336 47 348 48 391 84 421 72 449 88 480 80 511 100 592 68 633 75 679 45 695 53 705 52 755 78 790 67 840 80V141H0Z"/>
+ </defs>
+ <g filter="url(#paper)">
+  <circle cx="532" cy="57" r="39" fill="#cd5935"/>
+  <path fill="#c7d0bf" d="M129 111 310 65 384 38 424 59 437 60 459 74 488 68 530 88 598 55 615 58 656 36 685 62 748 87 840 77V135H129Z"/>
+  <use href="#range" fill="#8da69a"/>
+  <use href="#range" fill="url(#hatch)"/>
+  <path fill="#f6f3e6" d="M218 66 255 45 293 19 301 24 311 24 336 47 348 48 391 84 347 57 356 71 312 35 329 61 293 31 269 69 277 43 247 72 257 53ZM638 75 679 45 695 53 705 52 729 65 703 59 708 64 680 53 660 73 668 57Z"/>
+  <path fill="#648779" d="M0 83 63 65 92 82 123 85 169 108 193 102 247 112 283 92 304 96 321 89 410 117 466 104 489 111 561 92 576 95 631 79 649 82 710 67 732 70 840 47V142H0Z"/>
+  <path fill="#395f52" d="M0 75Q71 83 138 113L180 118 218 114 322 136 361 130 442 140 573 126 657 102 673 104 746 80 840 89V146H0Z"/>
+  <path fill="#d9ded1" d="M0 143H840V183H0Z"/>
+  <path stroke="#fffef9" stroke-width="2" d="M261 149h140m-36 5h94m-224 3h61m24 3h37m135-9h77m-44-5h55m-69 14h48m57-6h75m-191 11h164m-322 2h51m81 6h49m-247-3h74m-207 6h115m188 2h91m40-6h85"/>
+  <path stroke="#ca5d37" stroke-width="1.5" d="M513 146h49m-55 4h34m-10 3h23m-37 4h23m-12 5h16m-9 5h-11"/>
+  <g fill="#254d40">
+   <use href="#grove" transform="translate(9 41) scale(1.34)"/>
+   <use href="#grove" transform="translate(82 84) scale(.94)"/>
+   <use href="#grove" transform="translate(139 96) scale(.72)"/>
+   <use href="#grove" transform="translate(178 120) scale(.4)"/>
+   <use href="#grove" transform="translate(206 110) scale(.58)"/>
+   <use href="#grove" transform="translate(238 121) scale(.39)"/>
+   <use href="#grove" transform="translate(261 132) scale(.26)"/>
+   <path d="M0 129Q94 133 151 139L193 137 309 150 226 153 112 151 73 162 0 163Z"/>
+   <use href="#grove" transform="translate(840 34) scale(-1.6 1.6)"/>
+   <use href="#grove" transform="translate(753 60) scale(-1.2 1.2)"/>
+   <use href="#grove" transform="translate(680 89) scale(-.86 .86)"/>
+   <use href="#grove" transform="translate(636 110) scale(-.53 .53)"/>
+   <use href="#grove" transform="translate(606 124) scale(-.29 .29)"/>
+   <path d="M840 124 760 128 689 131 630 142 570 146 660 148 727 156 696 161 840 164Z"/>
+  </g>
+  <g fill="#153b32">
+   <use href="#grove" transform="translate(100 64) scale(-1.5 1.5)"/>
+   <use href="#fir" transform="translate(30 8) scale(1.2 2.33)"/>
+   <use href="#grove" transform="translate(89 100) scale(1.05)"/>
+   <path d="M0 151 55 150 118 163 223 172 140 174 175 177 272 181 0 188Z"/>
+   <use href="#fir" transform="translate(800 10) scale(1.6 2.32)"/>
+   <use href="#grove" transform="translate(829 57) scale(-1.55 1.55)"/>
+   <path d="M840 145 784 153 710 164 729 168 627 176 692 179 516 183 840 188Z"/>
+   <path d="M110 38q14-1 19 5 3-8 17-9-11 4-16 14-7-7-20-10m41-16q9 0 14 4 5-6 15-5-9 1-15 8-4-5-14-7m17 28q7-2 11 1 3-5 11-5-7 1-11 8-4-4-11-4"/>
+  </g>
+ </g>
+</svg>
