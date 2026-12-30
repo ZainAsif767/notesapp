@@ -1,29 +1,31 @@
-# Markdown Notes-App
+# Folio
 
-This React app is imported as React module called [ReactMde](https://www.npmjs.com/package/react-mde)
-It also includes module like [Split](https://www.npmjs.com/package/react-split-pane) and [Nanoid](https://www.npmjs.com/package/nanoid) 
+A browser-based Markdown notebook by [Zain Asif](https://github.com/ZainAsif767). Search the notebook, pin frequently used pages, and switch between plain Markdown and a typeset preview.
 
-### Some of the Features I added are: 
+![Folio reading view with an illustrated field guide](public/social.png)
 
-- Synced Notes with localStorage
-- Added note summary title
-- Moved modified notes to the top of the list
-- Delete notes
+## Use it
 
-## Solution 
+Choose **New note** to start writing. The first line becomes the note title. Format selected text with the toolbar or Ctrl/Command + B, I or K. The download button exports the current page as a Markdown file.
 
-- Github [Solution link](https://github.com/ZainAsif767/notesapp)
-- Live URL [Notes App](https://markdown-notes-app1.netlify.app/)
+Notes are stored under the original `notes` key in localStorage. Existing notes open on the same browser profile and origin. The starter collection appears only when that key is absent. A deliberately empty collection stays empty.
 
+Storage is local to one site and browser. Download important notes before clearing site data, changing domains or moving devices. Markdown files preserve links to images, without embedding the image files. There is no account or cloud sync.
 
-## ScreenShot
+## Run and test
 
-![image](https://user-images.githubusercontent.com/98703238/211536468-4530e52b-5e7a-43b6-819c-c1ce8552d7fb.png)
+Use Node 24 and npm.
 
-![image](https://user-images.githubusercontent.com/98703238/211536420-dec6c144-a61e-4bb1-8962-14e247d45dd8.png)
+```sh
+npm ci
+npm run dev
+npm run lint
+npm test
+npm run build
+```
 
-## Author
+The Vite production build goes to `build/`. Serve it at the root of an HTTPS site, or use localhost for development.
 
-- Website - [Zain Asif](www.github.com/zainasif767)
-- Frontend Mentor - [@zainasif767](https://www.frontendmentor.io/profile/ZainAsif767)
-- LinkedIn - [Zain Asif](https://www.linkedin.com/in/zain-asif-614337233)
+## Inside the editor
+
+React and TypeScript keep the note collection, selection and reading mode in sync. The preview uses react-markdown with GitHub Flavored Markdown support. Deleting an open note selects its neighbor and offers Undo. If a stored collection cannot be read, the app warns the writer and leaves the original value in place.
